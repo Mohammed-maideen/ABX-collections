@@ -1,0 +1,21 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@600;700&family=Jost:wght@400;500;600;700&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700&family=Quicksand:wght@600&display=swap");
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0px;
+  height: 100%;
+}
+:root {
+  accent-color: #8b004b;
+}
+button:focus-visible {
+  outline: 2px solid #8b004b !important;
+  outline-offset: 2px;
+}
+a {
+  text-decoration: none;
+}

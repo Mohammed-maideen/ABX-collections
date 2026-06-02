@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta charset="utf-8" />
+  <title>Product</title>
+  <link href="globals.css" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <header class="banner-wrapper">
+    <div class="banner-inner">
+      <a class="logo-link" href="index.html"></a>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="product-section product-detail">
+      <div class="product-detail-inner">
+        <div class="product-gallery">
+          <div class="gallery-main">
+            <img id="main-image" src="https://c.animaapp.com/mnykxdpko0umwb/img/rectangle-1.png" alt="product" />
+          </div>
+          <div class="gallery-thumbs" id="gallery-thumbs">
+            <!-- thumbnails inserted here -->
+          </div>
+        </div>
+
+        <div class="product-summary">
+          <h1 id="product-name">Product Name</h1>
+          <div class="meta-row">
+            <span id="product-orders">0 Orders</span>
+            <span class="meta-sep">|</span>
+            <span id="product-wishlist">0 Wish Listed</span>
+          </div>
+          <div class="price-row">
+            <span class="price-old" id="product-old-price"></span>
+            <span class="price-new" id="product-price">₹ 5,490.00</span>
+          </div>
+
+          <div class="qty-row">
+            <label>Qty</label>
+            <div class="qty-control">
+              <button id="qty-decr" type="button">-</button>
+              <input id="qty-input" type="number" value="1" min="1" />
+              <button id="qty-incr" type="button">+</button>
+            </div>
+          </div>
+
+          <div class="total-row">Total Price: <span id="total-price">₹ 5,490.00</span></div>
+
+          <div class="action-row">
+            <button class="btn-black" id="buy-now">Buy now</button>
+            <button class="btn-primary" id="add-to-cart">Add to cart</button>
+            <button class="btn-like" id="wish-btn">❤ 0</button>
+          </div>
+        </div>
+
+        <aside class="product-sidebar">
+          <div class="sidebar-benefits">
+            <div class="benefit"><strong>Fast Delivery</strong><span>all across the country</span></div>
+            <div class="benefit"><strong>Safe Payment</strong></div>
+            <div class="benefit"><strong>7 Days Return Policy</strong></div>
+            <div class="benefit"><strong>100% Authentic Products</strong></div>
+          </div>
+
+          <div class="also-like">
+            <div class="also-head"><h3>You May Also Like</h3><a href="collection.html">View all</a></div>
+            <div id="also-list">
+              <!-- similar products inserted here -->
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo-col">
+        <p class="footer-tagline">We also believe to work socially for the society along with the running business.</p>
+      </div>
+      <div class="footer-contact-col">
+        <h3 class="footer-heading">ABOUT US</h3>
+        <address class="footer-address">Tamil Nadu<br/>Email: abx@gmail.com<br/>Phone: 1234567890</address>
+      </div>
+    </div>
+    <div class="footer-bottom"><p class="footer-copy">Copyright 2026 © <strong>ABX</strong> All Rights Reserved.</p></div>
+  </footer>
+</body>
+</html>

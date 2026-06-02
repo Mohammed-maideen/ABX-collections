@@ -1,0 +1,1745 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta charset="utf-8" />
+    <title>
+        ABX
+    </title>
+    <link href="globals.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="/static/anima.min.js" type="module"></script>
+</head>
+
+<body>
+    <div class="abx-collections">
+        <div class="body-wrapper">
+            <div class="body">
+                <!-- ===== HEADER ===== -->
+                <header class="banner-wrapper" id="top">
+                    <div class="banner-inner">
+                            <a class="logo-link" href="#top">
+                        </a>
+                        <div class="header-right">
+                            <div class="header-upper">
+                                <div class="header-search">
+                                    <label class="visually-hidden" for="header-search-input">
+                                        Search products
+                                    </label>
+                                    <div class="search-bar">
+                                        <img alt="" class="search-icon" role="presentation"
+                                            src="https://c.animaapp.com/mnykxdpko0umwb/img/svg.svg" />
+                                        <input autocomplete="off" class="search-input" id="header-search-input"
+                                            placeholder="What" type="search" />
+                                    </div>
+                                </div>
+                                <div class="header-icons">
+                                    <a aria-label="WhatsApp" class="desktop-only icon-btn wa-btn" href="https://wa.me/"
+                                        rel="noopener noreferrer" target="_blank">
+                                        <svg aria-hidden="true" class="icon-svg" fill="currentColor" height="22"
+                                            viewBox="0 0 24 24" width="22">
+                                            <path
+                                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z">
+                                            </path>
+                                        </svg>
+                                    </a>
+                                    <button aria-label="Login" class="desktop-only icon-btn" type="button">
+                                        <img alt="" class="icon-img" role="presentation"
+                                            src="https://c.animaapp.com/mnykxdpko0umwb/img/link---login---svg.svg" />
+                                    </button>
+                                    <button aria-label="Cart, 0 items" class="icon-btn cart-btn" id="cart-btn"
+                                        type="button">
+                                        <div class="cart-wrap">
+                                            <img alt="" class="icon-img" role="presentation"
+                                                src="https://c.animaapp.com/mnykxdpko0umwb/img/svg-4.svg" />
+                                            <span class="cart-badge" id="cart-count">
+                                                0
+                                            </span>
+                                        </div>
+                                    </button>
+                                    <button aria-expanded="false" aria-label="Open menu" class="hamburger mobile-only"
+                                        id="hamburger-btn" type="button">
+                                        <span>
+                                        </span>
+                                        <span>
+                                        </span>
+                                        <span>
+                                        </span>
+                                    </button>
+                                </div>
+                            </div>
+                            <nav aria-label="Primary navigation" class="desktop-nav" id="desktop-nav">
+                                <a class="nav-link" data-section="best-sellers" href="collection.html?section=best-sellers">BEST SELLERS</a>
+                                <a class="nav-link" data-section="craft-stories" href="collection.html?section=craft-stories">CRAFT STORIES</a>
+                                <a class="nav-link" data-section="popup-shop" href="collection.html?section=popup-shop">POPUP SHOP</a>
+                                <a class="nav-link" data-section="dresses" href="collection.html?section=dresses">DRESSES</a>
+                                <a class="nav-link" data-section="handpicked" href="collection.html?section=handpicked">HANDPICKED</a>
+                                <a class="nav-link" data-section="under-999" href="collection.html?section=under-999">UNDER ₹ 999</a>
+                                <a class="nav-link" data-section="swasvya" href="about.html#swasvya">SWASVYA</a>
+                                <a class="nav-link" data-section="swarnika" href="about.html#swarnika">SWARNIKA</a>
+                                <a class="nav-link" data-section="video" href="about.html#video">VIDEO</a>
+                            </nav>
+                        </div>
+                    </div>
+                </header>
+                <!-- Mobile off-canvas menu -->
+                <div aria-hidden="true" class="mobile-menu" id="mobile-menu">
+                    <button aria-label="Close menu" class="mobile-menu-backdrop" id="mobile-menu-backdrop"
+                        tabindex="-1" type="button">
+                    </button>
+                    <aside class="mobile-menu-panel">
+                        <div class="mobile-menu-inner">
+                            <nav aria-label="Mobile navigation" class="mobile-nav">
+                                <a class="mob-nav-link" data-close href="collection.html?section=best-sellers">BEST SELLERS</a>
+                                <a class="mob-nav-link" data-close href="collection.html?section=craft-stories">CRAFT STORIES</a>
+                                <a class="mob-nav-link" data-close href="collection.html?section=popup-shop">POPUP SHOP</a>
+                                <a class="mob-nav-link" data-close href="collection.html?section=dresses">DRESSES</a>
+                                <a class="mob-nav-link" data-close href="collection.html?section=handpicked">HANDPICKED</a>
+                                <a class="mob-nav-link" data-close href="collection.html?section=under-999">UNDER ₹ 999</a>
+                                <a class="mob-nav-link" data-close href="about.html#swasvya">SWASVYA</a>
+                                <a class="mob-nav-link" data-close href="about.html#swarnika">SWARNIKA</a>
+                                <a class="mob-nav-link" data-close href="about.html#video">VIDEO</a>
+                            </nav>
+                            <div class="mobile-menu-footer">
+                                <button class="mobile-menu-footer-btn" type="button">
+                                    <img alt="" class="mobile-menu-footer-icon" role="presentation"
+                                        src="https://c.animaapp.com/mnykxdpko0umwb/img/link---login---svg.svg" />
+                                    <span>
+                                        Profile
+                                    </span>
+                                </button>
+                                <a class="mobile-menu-footer-btn mobile-menu-footer-wa" data-close="" href="https://wa.me/"
+                                    rel="noopener noreferrer" target="_blank">
+                                    <svg aria-hidden="true" class="mobile-menu-footer-icon" fill="currentColor"
+                                        height="22" viewBox="0 0 24 24" width="22">
+                                        <path
+                                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z">
+                                        </path>
+                                    </svg>
+                                    <span>
+                                        WhatsApp
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+                <!-- ===== MAIN CONTENT ===== -->
+                <main class="main-content">
+                    <!-- ===== HERO ===== -->
+                    <section aria-label="Hero banner" class="hero" id="hero">
+                        <div class="hero-inner">
+                            <div class="hero-text">
+                                <h1 class="hero-heading">
+                                    Begin the Year in Beautiful Drapes!
+                                </h1>
+                                <p class="hero-sub">
+                                    Discover festive sarees perfect for your Ugadi celebrations.
+                                </p>
+                                <button class="btn-primary hero-cta" onclick="scrollToSection('spotlight')"
+                                    type="button">
+                                    Shop Now
+                                </button>
+                                <div class="slide-dots">
+                                    <button aria-label="Slide 1" class="dot dot-active" data-dot="0"
+                                        type="button">
+                                    </button>
+                                    <button aria-label="Slide 2" class="dot" data-dot="1" type="button">
+                                    </button>
+                                </div>
+                            </div>
+                            <div aria-label="Banner image" class="hero-image" role="img">
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Section separator -->
+                    <div aria-hidden="true" class="section-sep-strip">
+                        <div class="sep-img sep-img-1">
+                        </div>
+                    </div>
+                    <!-- ===== SHOP BY PRICE ===== -->
+                    <section aria-labelledby="price-heading" class="price-section" id="price">
+                        <div class="price-section-inner">
+                            <div class="price-box">
+                                <h2 class="section-title pink" id="price-heading">
+                                    Shop By Price
+                                </h2>
+                                <div class="title-rule pink-rule">
+                                </div>
+                                <div class="price-tiles">
+                                    <button class="price-tile tile-rounded" type="button">
+                                        <span>
+                                            Under
+                                            <br />
+                                            599
+                                        </span>
+                                    </button>
+                                    <button class="price-tile tile-rounded" type="button">
+                                        <span>
+                                            Under
+                                            <br />
+                                            999
+                                        </span>
+                                    </button>
+                                    <button class="price-tile tile-rounded" type="button">
+                                        <span>
+                                            Under
+                                            <br />
+                                            1599
+                                        </span>
+                                    </button>
+                                    <button class="price-tile tile-rounded" type="button">
+                                        <span>
+                                            Under
+                                            <br />
+                                            1899
+                                        </span>
+                                    </button>
+                                    <button class="price-tile tile-rounded" type="button">
+                                        <span>
+                                            Above
+                                            <br />
+                                            2499
+                                        </span>
+                                    </button>
+                                </div>
+                                <div class="price-deco">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- Shop By Category -->
+                    <section aria-labelledby="category-heading" class="category-section">
+                        <div class="category-section-inner">
+                            <div class="category-box">
+                                <h2 class="section-title pink" id="category-heading">
+                                    Shop By Category
+                                </h2>
+                                <div class="title-rule pink-rule">
+                                </div>
+                                <div class="category-scroll-wrap">
+                                    <div class="category-owl owl-carousel owl-theme">
+                                        <div class="item">
+                                            <button class="cat-item" type="button">
+                                                <img alt="Anaya Grace" class="cat-img"
+                                                    src="https://c.animaapp.com/mnykxdpko0umwb/img/rectangle-1.png" />
+                                                <span class="cat-label">
+                                                    Anaya Grace
+                                                </span>
+                                            </button>
+                                        </div>
+                                        <div class="item">
+                                            <button class="cat-item" type="button">
+                                                <img alt="Ishika Silk" class="cat-img"
+                                                    src="https://c.animaapp.com/mnykxdpko0umwb/img/rectangle-2.png" />
+                                                <span class="cat-label">
+                                                    Ishika Silk
+                                                </span>
+                                            </button>
+                                        </div>
+                                        <div class="item">
+                                            <button class="cat-item" type="button">
+                                                <img alt="Meera Classic" class="cat-img"
+                                                    src="https://c.animaapp.com/mnykxdpko0umwb/img/rectangle-3.png" />
+                                                <span class="cat-label">
+                                                    Meera Classic
+                                                </span>
+                                            </button>
+                                        </div>
+                                        <div class="item">
+                                            <button class="cat-item" type="button">
+                                                <img alt="Kavya Elegance" class="cat-img"
+                                                    src="https://c.animaapp.com/mnykxdpko0umwb/img/rectangle-4.png" />
+                                                <span class="cat-label">
+                                                    Kavya Elegance
+                                                </span>
+                                            </button>
+                                        </div>
+                                        <div class="item">
+                                            <button class="cat-item" type="button">
+                                                <img alt="Aadhira Royal" class="cat-img"
+                                                    src="https://c.animaapp.com/mnykxdpko0umwb/img/rectangle-5.png" />
+                                                <span class="cat-label">
+                                                    Aadhira Royal
+                                                </span>
+                                            </button>
+                                        </div>
+                                        <div class="item">
+                                            <button class="cat-item" type="button">
+                                                <img alt="Diya Heritage" class="cat-img"
+                                                    src="https://c.animaapp.com/mnykxdpko0umwb/img/rectangle-6.png" />
+                                                <span class="cat-label">
+                                                    Diya Heritage
+                                                </span>
+                                            </button>
+                                        </div>
+                                        <div class="item">
+                                            <button class="cat-item" type="button">
+                                                <img alt="Sahana Soft" class="cat-img"
+                                                    src="https://c.animaapp.com/mnykxdpko0umwb/img/rectangle-7.png" />
+                                                <span class="cat-label">
+                                                    Sahana Soft
+                                                </span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- ===== PRODUCTS ===== -->
+                    <section aria-labelledby="grace-heading" class="product-section bg-white" id="grace">
+                        <div class="section-header">
+                            <div class="section-header-left">
+                                <h2 class="section-title maroon" id="grace-heading">
+                                    Grace in Bloom
+                                </h2>
+                                <div class="title-rule maroon-rule">
+                                </div>
+                            </div>
+                            <button class="btn-view-all" onclick="scrollToSection('grace')">
+                                View All
+                            </button>
+                        </div>
+                        <div class="products-scroll-wrap">
+                            <div class="products-track" id="grace-track">
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img traditions-kalamkari-3">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Anaya Grace Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img admiral-blue-5">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Ishika Silk Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <img alt="Meera Classic Drape" class="product-img"
+                                            src="https://c.animaapp.com/mnykxdpko0umwb/img/container.svg" />
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Meera Classic Drape
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img traditions-kalamkari-wrapper">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Kavya Elegance Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img royal-beige-5">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Aadhira Royal Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <img alt="Meera Classic Drape" class="product-img"
+                                            src="https://c.animaapp.com/mnykxdpko0umwb/img/container.svg" />
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Meera Classic Drape
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img traditions-kalamkari-wrapper">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Kavya Elegance Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img royal-beige-5">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Aadhira Royal Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="scroll-progress-bar">
+                            <div class="scroll-progress-fill" id="grace-fill">
+                            </div>
+                        </div>
+                        <div class="carousel-nav">
+                            <button aria-label="Previous" class="carousel-btn" data-dir="-1" data-fill="grace-fill"
+                                data-track="grace-track">
+                                ←
+                            </button>
+                            <button aria-label="Next" class="carousel-btn" data-dir="1" data-fill="grace-fill"
+                                data-track="grace-track">
+                                →
+                            </button>
+                        </div>
+                    </section>
+                    <!-- ===== LARGE BANNER IMAGE ===== -->
+                    <div aria-hidden="true" class="large-banner-img">
+                        <img alt="ABX decorative"
+                            src="https://c.animaapp.com/mnykxdpko0umwb/img/group-3.png"
+                            style="width:100%;display:block;" />
+                    </div>
+                    <!-- Section separator -->
+                    <div aria-hidden="true" class="section-sep-img">
+                    </div>
+                    <!-- ===== IN THE SPOTLIGHT ===== -->
+                    <section aria-labelledby="spotlight-heading" class="product-section bg-pink" id="spotlight">
+                        <div class="section-header">
+                            <div class="section-header-left">
+                                <h2 class="section-title maroon" id="spotlight-heading">
+                                    In the Spotlight
+                                </h2>
+                                <div class="title-rule maroon-rule">
+                                </div>
+                            </div>
+                            <button class="btn-view-all" onclick="scrollToSection('spotlight')">
+                                view all
+                            </button>
+                        </div>
+                        <div class="products-scroll-wrap">
+                            <div class="products-track" id="spotlight-track">
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img traditions-kalamkari">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Anaya Grace Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img admiral-blue">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Ishika Silk Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img heritage-kalamkari">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Meera Classic Drape
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img deep-maroon">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Kavya Elegance Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img royal-beige">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Aadhira Royal Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img heritage-kalamkari">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Meera Classic Drape
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img deep-maroon">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Kavya Elegance Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img royal-beige">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Aadhira Royal Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="scroll-progress-bar">
+                            <div class="scroll-progress-fill" id="spotlight-fill">
+                            </div>
+                        </div>
+                        <div class="carousel-nav">
+                            <button aria-label="Previous" class="carousel-btn" data-dir="-1" data-fill="spotlight-fill"
+                                data-track="spotlight-track">
+                                ←
+                            </button>
+                            <button aria-label="Next" class="carousel-btn" data-dir="1" data-fill="spotlight-fill"
+                                data-track="spotlight-track">
+                                →
+                            </button>
+                        </div>
+                    </section>
+                    <!-- ===== STATS ===== -->
+                    <div class="stats-section">
+                        <div class="stats-inner">
+                            <div class="stat-item">
+                                <div class="stat-number">
+                                    <span class="stat-big">
+                                        500
+                                    </span>
+                                    <span class="stat-suffix">
+                                        K+
+                                    </span>
+                                </div>
+                                <div class="stat-divider">
+                                </div>
+                                <p class="stat-label">
+                                    Order
+                                </p>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">
+                                    <span class="stat-big">
+                                        50
+                                    </span>
+                                    <span class="stat-suffix">
+                                        K+
+                                    </span>
+                                </div>
+                                <div class="stat-divider">
+                                </div>
+                                <p class="stat-label">
+                                    Woman's Reseller Family
+                                </p>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">
+                                    <span class="stat-big">
+                                        2
+                                    </span>
+                                    <span class="stat-suffix">
+                                        K+
+                                    </span>
+                                </div>
+                                <div class="stat-divider">
+                                </div>
+                                <p class="stat-label">
+                                    Town Covered
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ===== CELEBRATION EDIT ===== -->
+                    <section aria-labelledby="celebration-heading" class="product-section bg-white" id="celebration">
+                        <div class="section-header">
+                            <div class="section-header-left">
+                                <h2 class="section-title maroon" id="celebration-heading">
+                                    Celebration Edit
+                                </h2>
+                                <div class="title-rule maroon-rule">
+                                </div>
+                            </div>
+                            <button class="btn-view-all" onclick="scrollToSection('celebration')">
+                                View All
+                            </button>
+                        </div>
+                        <div class="products-scroll-wrap">
+                            <div class="products-track" id="celebration-track">
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img traditions-kalamkari-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Anaya Grace Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img admiral-blue-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Ishika Silk Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img heritage-kalamkari-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Meera Classic Drape
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img deep-maroon-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Kavya Elegance Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img royal-beige-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Aadhira Royal Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img heritage-kalamkari-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Meera Classic Drape
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img deep-maroon-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Kavya Elegance Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img royal-beige-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Aadhira Royal Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="scroll-progress-bar bg-tan">
+                            <div class="scroll-progress-fill" id="celebration-fill">
+                            </div>
+                        </div>
+                        <div class="carousel-nav">
+                            <button aria-label="Previous" class="carousel-btn" data-dir="-1"
+                                data-fill="celebration-fill" data-track="celebration-track">
+                                ←
+                            </button>
+                            <button aria-label="Next" class="carousel-btn" data-dir="1" data-fill="celebration-fill"
+                                data-track="celebration-track">
+                                →
+                            </button>
+                        </div>
+                    </section>
+                    <!-- ===== SHOP BY OCCASION ===== -->
+                    <section aria-labelledby="occasion-heading" class="occasion-section" id="occasion">
+                        <div class="occasion-header">
+                            <h2 class="section-title maroon" id="occasion-heading">
+                                Shop by Occasion
+                            </h2>
+                            <div class="title-rule maroon-rule">
+                            </div>
+                            <p class="occasion-sub">
+                                Styled For Every Moment
+                            </p>
+                        </div>
+                        <div class="occasion-grid">
+                            <button aria-label="Sarees for Baby Shower" class="occasion-tile tall"
+                                style="background-image:url(https://c.animaapp.com/mnykxdpko0umwb/img/link---sarees-for-baby-shower.png)">
+                            </button>
+                            <button aria-label="Wedding Sarees" class="occasion-tile tall"
+                                style="background-image:url(https://c.animaapp.com/mnykxdpko0umwb/img/link---wedding-sarees.png)">
+                            </button>
+                            <button aria-label="Pooja Sarees" class="occasion-tile tall"
+                                style="background-image:url(https://c.animaapp.com/mnykxdpko0umwb/img/link---pooja-sarees.png)">
+                            </button>
+                            <button aria-label="Sarees for Haldi" class="occasion-tile short"
+                                style="background-image:url(https://c.animaapp.com/mnykxdpko0umwb/img/link---sarees-for-haldi.png)">
+                            </button>
+                            <button aria-label="Jacquard Weaving" class="occasion-tile short"
+                                style="background-image:url(https://c.animaapp.com/mnykxdpko0umwb/img/link---jacquard-weaving.png)">
+                            </button>
+                            <button aria-label="Sarees for Mehandi" class="occasion-tile short"
+                                style="background-image:url(https://c.animaapp.com/mnykxdpko0umwb/img/link---sarees-for-mehandi.png)">
+                            </button>
+                            <button aria-label="New Arrivals" class="occasion-tile short"
+                                style="background-image:url(https://c.animaapp.com/mnykxdpko0umwb/img/link---new-arrivals.png)">
+                            </button>
+                        </div>
+                    </section>
+                    <!-- ===== THREADS OF TRADITION ===== -->
+                    <section aria-labelledby="threads-heading" class="product-section bg-light-pink" id="threads">
+                        <div class="section-header">
+                            <div class="section-header-left">
+                                <h2 class="section-title maroon" id="threads-heading">
+                                    Threads of Tradition
+                                </h2>
+                                <div class="title-rule maroon-rule">
+                                </div>
+                            </div>
+                            <button class="btn-view-all" onclick="scrollToSection('threads')">
+                                view all
+                            </button>
+                        </div>
+                        <div class="products-scroll-wrap">
+                            <div class="products-track" id="threads-track">
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img traditions-kalamkari-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Anaya Grace Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img admiral-blue-3">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Ishika Silk Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img heritage-kalamkari-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Meera Classic Drape
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img deep-maroon-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Kavya Elegance Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img royal-beige-3">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Aadhira Royal Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img heritage-kalamkari-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Meera Classic Drape
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img deep-maroon-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Kavya Elegance Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img royal-beige-3">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Aadhira Royal Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="scroll-progress-bar">
+                            <div class="scroll-progress-fill" id="threads-fill">
+                            </div>
+                        </div>
+                        <div class="carousel-nav">
+                            <button aria-label="Previous" class="carousel-btn" data-dir="-1" data-fill="threads-fill"
+                                data-track="threads-track">
+                                ←
+                            </button>
+                            <button aria-label="Next" class="carousel-btn" data-dir="1" data-fill="threads-fill"
+                                data-track="threads-track">
+                                →
+                            </button>
+                        </div>
+                    </section>
+                    <!-- ===== ARCH SHAPE IMAGE ===== -->
+                    <div aria-hidden="true" class="arch-shape-section">
+                        <img alt="Arch shape"
+                            src="https://c.animaapp.com/mnykxdpko0umwb/img/link---arch-shape-image.png"
+                            style="width:100%;height:100%;object-fit:cover;border-radius:20px 0 0 0;" />
+                    </div>
+                    <!-- ===== MINIMAL MAGIC ===== -->
+                    <section aria-labelledby="minimal-heading" class="product-section bg-light-pink" id="minimal">
+                        <div class="section-header">
+                            <div class="section-header-left">
+                                <h2 class="section-title maroon" id="minimal-heading">
+                                    Minimal Magic
+                                </h2>
+                                <div class="title-rule maroon-rule">
+                                </div>
+                            </div>
+                            <button class="btn-view-all" onclick="scrollToSection('minimal')">
+                                view all
+                            </button>
+                        </div>
+                        <div class="products-scroll-wrap">
+                            <div class="products-track" id="minimal-track">
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img traditions-kalamkari-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Anaya Grace Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img admiral-blue-4">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Ishika Silk Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img heritage-kalamkari-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Meera Classic Drape
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img deep-maroon-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Kavya Elegance Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img royal-beige-4">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Aadhira Royal Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img heritage-kalamkari-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Meera Classic Drape
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img deep-maroon-2">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Kavya Elegance Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                                <article class="product-card clickable" tabindex="0">
+                                    <div class="product-img-wrap">
+                                        <div class="product-img royal-beige-4">
+                                        </div>
+                                        <div class="product-overlay">
+                                            <span>
+                                                Quick View
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="product-info">
+                                        <p class="product-name">
+                                            Aadhira Royal Saree
+                                        </p>
+                                        <p class="product-price">
+                                            ₹ 5,545.00
+                                        </p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                        <div class="scroll-progress-bar">
+                            <div class="scroll-progress-fill" id="minimal-fill">
+                            </div>
+                        </div>
+                        <div class="carousel-nav">
+                            <button aria-label="Previous" class="carousel-btn" data-dir="-1" data-fill="minimal-fill"
+                                data-track="minimal-track">
+                                ←
+                            </button>
+                            <button aria-label="Next" class="carousel-btn" data-dir="1" data-fill="minimal-fill"
+                                data-track="minimal-track">
+                                →
+                            </button>
+                        </div>
+                    </section>
+                    <!-- ===== ABOUT / VIDEO SECTION ===== -->
+                    <section aria-labelledby="about-heading" class="about-section" id="about">
+                        <div aria-label="ABX video thumbnail" class="about-video" role="img">
+                            </div>
+                            <div class="about-text">
+                                <h2 class="about-title" id="about-heading">
+                                    ABX – The Soul of Indian Sarees
+                                </h2>
+                            <div class="title-rule maroon-rule">
+                            </div>
+                            <p class="about-subtitle">
+                                About ABX
+                            </p>
+                            <p class="about-body">
+                                Inspired By The Word "ABX," Symbolizing Eras And Everlasting Beauty, ABX
+                                Reflects The Essence Of Tradition, Grace, And Evolving Style.
+                            </p>
+                            <p class="about-body">
+                                Founded In 2017, ABX Began Its Journey With A Vision To Redefine Saree
+                                Fashion By Blending Tradition With Modern Elegance.
+                            </p>
+                            <p class="about-body">
+                                Today, ABX Stands As A Symbol Of Growth And Elegance, Reflecting A
+                                Remarkable Journey From A Humble Beginning To A Trusted Name In The Saree Industry.
+                            </p>
+                            <button class="btn-know-more">
+                                KNOW MORE ABOUT US
+                            </button>
+                        </div>
+                    </section>
+                    <!-- ===== REVIEWS ===== -->
+                    <section aria-labelledby="reviews-heading" class="reviews-section" id="reviews">
+                        <div class="reviews-inner">
+                            <div class="reviews-header">
+                                <div class="reviews-title-bar">
+                                    <p class="reviews-title" id="reviews-heading">
+                                        Let customers speak for us
+                                    </p>
+                                </div>
+                                <p class="reviews-count">
+                                    from 23711 reviews
+                                </p>
+                                <img alt="Star rating" class="reviews-stars-total"
+                                    src="https://c.animaapp.com/mnykxdpko0umwb/img/svg-5.svg" />
+                            </div>
+                            <div class="reviews-cards">
+                                <div class="review-card">
+                                    <div class="review-img soft-tussar-barbie">
+                                    </div>
+                                    <img alt="5 stars" class="review-stars"
+                                        src="https://c.animaapp.com/mnykxdpko0umwb/img/img---5-stars.svg" />
+                                    <p class="review-name">
+                                        Gantasala Pushpa
+                                    </p>
+                                    <p class="review-text">
+                                        What i thought in my mind....the saree full fill my thoughts....tq
+                                    </p>
+                                </div>
+                                <div class="review-card">
+                                    <div class="review-img red-pure-cotton">
+                                    </div>
+                                    <img alt="5 stars" class="review-stars"
+                                        src="https://c.animaapp.com/mnykxdpko0umwb/img/img---5-stars.svg" />
+                                    <p class="review-name">
+                                        drashti kothiya
+                                    </p>
+                                    <p class="review-text">
+                                        good product
+                                    </p>
+                                </div>
+                                <div class="review-card">
+                                    <div class="review-img maroon-soft-silk">
+                                    </div>
+                                    <img alt="5 stars" class="review-stars"
+                                        src="https://c.animaapp.com/mnykxdpko0umwb/img/img---5-stars.svg" />
+                                    <p class="review-name">
+                                        Sakshi Katoch
+                                        <span class="review-verified">
+                                            Verified
+                                        </span>
+                                    </p>
+                                    <p class="review-text">
+                                        Rich color, subtle design, and very graceful drape, looks premium and suits you
+                                        beautifully. Thanku Vastranand
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </main>
+                <!-- ===== FOOTER ===== -->
+                <footer class="site-footer">
+                    <div class="footer-inner">
+                        <div class="footer-logo-col">
+                            <p class="footer-tagline">
+                                We also believe to work socially for the society along with the running business.
+                            </p>
+                        </div>
+                        <div class="footer-links-col">
+                            <h3 class="footer-heading">
+                                POLICY AND ENQUIRY
+                            </h3>
+                            <ul>
+                                <li>
+                                    <a class="footer-link" href="#">
+                                        Return &amp; Exchange Policy
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="footer-link" href="#">
+                                        Privacy Policy
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="footer-link" href="#">
+                                        Shipping Policy
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="footer-link" href="#">
+                                        Terms and Conditions
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="footer-links-col">
+                            <h3 class="footer-heading">
+                                INFORMATION
+                            </h3>
+                            <ul>
+                                <li>
+                                    <a class="footer-link" href="#">
+                                        Video Shopping
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="footer-link" href="#">
+                                        About us
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="footer-link" href="#">
+                                        Contact us
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="footer-link" href="#">
+                                        Blogs
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="footer-link" href="#">
+                                        Customer Story
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="footer-link" href="#">
+                                        Track Order
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="footer-link" href="#">
+                                        Cancel
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="footer-link" href="#">
+                                        Sitemap
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="footer-link" href="#">
+                                        FAQ's
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="footer-contact-col">
+                            <h3 class="footer-heading">
+                                ABOUT US
+                            </h3>
+                            <address class="footer-address">
+                                Tamil Nadu
+                                <br />
+                                Email: abx@gmail.com
+                                <br />
+                                Phone: 1234567890
+                            </address>
+                            <div class="footer-contact-item">
+                                <img alt="Phone" class="footer-contact-icon"
+                                    src="https://c.animaapp.com/mnykxdpko0umwb/img/svg-1.svg" />
+                                <span class="footer-link">
+                                    1234567890
+                                </span>
+                            </div>
+                            <div class="footer-contact-item">
+                                <img alt="Phone" class="footer-contact-icon"
+                                    src="https://c.animaapp.com/mnykxdpko0umwb/img/svg-1.svg" />
+                                <span class="footer-link">
+                                    1234567890
+                                </span>
+                            </div>
+                            <div class="footer-contact-item">
+                                <img alt="Email" class="footer-contact-icon"
+                                    src="https://c.animaapp.com/mnykxdpko0umwb/img/svg-3.svg" />
+                                <span class="footer-link">
+                                    abx@gmail.com
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="footer-social-bar">
+                            <span class="footer-social-label">
+                                Social Media
+                            </span>
+                            <img alt="Social media links" class="footer-social-icons"
+                                src="https://c.animaapp.com/mnykxdpko0umwb/img/list.svg" />
+                        </div>
+                        <p class="footer-copy">
+                            Copyright 2026 ©
+                            <strong>
+                                ABX
+                            </strong>
+                            All Rights Reserved.
+                        </p>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js">
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js">
+    </script>
+    <script>
+        /* ===== HAMBURGER / OFF-CANVAS MENU ===== */
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuBackdrop = document.getElementById('mobile-menu-backdrop');
+
+        function setMobileMenuOpen(open) {
+            if (!mobileMenu || !hamburgerBtn) return;
+            mobileMenu.classList.toggle('is-open', open);
+            hamburgerBtn.classList.toggle('is-open', open);
+            hamburgerBtn.setAttribute('aria-expanded', String(open));
+            mobileMenu.setAttribute('aria-hidden', String(!open));
+            document.body.style.overflow = open ? 'hidden' : '';
+        }
+
+        function closeMobileMenu() {
+            setMobileMenuOpen(false);
+        }
+
+        hamburgerBtn.addEventListener('click', () => {
+            setMobileMenuOpen(!mobileMenu.classList.contains('is-open'));
+        });
+
+        if (mobileMenuBackdrop) {
+            mobileMenuBackdrop.addEventListener('click', closeMobileMenu);
+        }
+
+        document.querySelectorAll('[data-close]').forEach(link => {
+            link.addEventListener('click', closeMobileMenu);
+        });
+
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && mobileMenu && mobileMenu.classList.contains('is-open')) {
+                closeMobileMenu();
+            }
+        });
+
+        /* ===== SMOOTH SCROLL for desktop nav ===== */
+        function scrollToSection(id) {
+            const el = document.getElementById(id);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', e => {
+                e.preventDefault();
+                const href = link.getAttribute('href').replace('#', '');
+                scrollToSection(href);
+                // Active highlight
+                document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+                link.classList.add('active');
+            });
+        });
+
+        /* ===== CAROUSEL BUTTONS ===== */
+        document.querySelectorAll('.carousel-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const track = document.getElementById(btn.dataset.track);
+                const fill = document.getElementById(btn.dataset.fill);
+                const dir = parseInt(btn.dataset.dir, 10);
+                const cardW = track.querySelector('.product-card').offsetWidth + 24;
+                track.scrollBy({ left: dir * cardW * 2, behavior: 'smooth' });
+                setTimeout(() => updateFill(track, fill), 400);
+            });
+        });
+
+        function updateFill(track, fill) {
+            if (!track || !fill) return;
+            const ratio = track.scrollLeft / (track.scrollWidth - track.clientWidth);
+            fill.style.width = Math.min(100, Math.max(8, ratio * 100)) + '%';
+        }
+
+        document.querySelectorAll('.products-track').forEach(track => {
+            const fillId = track.id.replace('-track', '-fill');
+            const fill = document.getElementById(fillId);
+            track.addEventListener('scroll', () => updateFill(track, fill));
+        });
+
+        /* ===== HERO SLIDE DOTS ===== */
+        const dots = document.querySelectorAll('.dot');
+        dots.forEach(dot => {
+            dot.addEventListener('click', () => {
+                dots.forEach(d => d.classList.remove('dot-active'));
+                dot.classList.add('dot-active');
+            });
+        });
+
+        /* ===== PRODUCT CARD CLICK ===== */
+        document.querySelectorAll('.product-card.clickable').forEach(card => {
+            card.addEventListener('click', () => {
+                card.classList.toggle('card-selected');
+            });
+            card.addEventListener('keydown', e => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    card.click();
+                }
+            });
+        });
+
+        /* ===== ACTIVE NAV ON SCROLL ===== */
+        const sections = ['hero', 'grace', 'spotlight', 'celebration', 'occasion', 'threads', 'minimal', 'about', 'reviews'];
+        const navLinks = document.querySelectorAll('.nav-link');
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    navLinks.forEach(l => {
+                        l.classList.toggle('active', l.getAttribute('href') === '#' + entry.target.id);
+                    });
+                }
+            });
+        }, { threshold: 0.3 });
+
+        sections.forEach(id => {
+            const el = document.getElementById(id);
+            if (el) observer.observe(el);
+        });
+
+        /* ===== STICKY HEADER: compact based on hero position (not scrollY — avoids feedback flicker) ===== */
+        const siteHeader = document.getElementById('top');
+        const heroEl = document.getElementById('hero');
+        const HERO_TOP_COMPACT = -6;
+        const HERO_TOP_EXPAND = 28;
+        let headerCompact = false;
+        let headerLayoutRaf = 0;
+        function syncHeaderCompactFromLayout() {
+            headerLayoutRaf = 0;
+            if (!siteHeader || !heroEl) return;
+            const heroTop = heroEl.getBoundingClientRect().top;
+            if (!headerCompact && heroTop < HERO_TOP_COMPACT) {
+                headerCompact = true;
+                siteHeader.classList.add('is-scrolled');
+            } else if (headerCompact && heroTop > HERO_TOP_EXPAND) {
+                headerCompact = false;
+                siteHeader.classList.remove('is-scrolled');
+            }
+        }
+        function queueHeaderCompactSync() {
+            if (headerLayoutRaf) return;
+            headerLayoutRaf = requestAnimationFrame(syncHeaderCompactFromLayout);
+        }
+        function initHeaderCompact() {
+            if (!siteHeader || !heroEl) return;
+            const heroTop = heroEl.getBoundingClientRect().top;
+            if (heroTop < HERO_TOP_COMPACT) {
+                headerCompact = true;
+                siteHeader.classList.add('is-scrolled');
+            } else if (heroTop > HERO_TOP_EXPAND) {
+                headerCompact = false;
+                siteHeader.classList.remove('is-scrolled');
+            }
+        }
+        window.addEventListener('scroll', queueHeaderCompactSync, { passive: true });
+        window.addEventListener('resize', queueHeaderCompactSync, { passive: true });
+        initHeaderCompact();
+
+        /* ===== SHOP BY CATEGORY — Owl Carousel (3 items on mobile, full row on desktop) ===== */
+        jQuery(function ($) {
+            const $owl = $('.category-owl');
+            if (!$owl.length) return;
+            $owl.owlCarousel({
+                loop: false,
+                rewind: true,
+                margin: 14,
+                nav: true,
+                dots: true,
+                navText: ['\u2039', '\u203a'],
+                responsive: {
+                    0: {
+                        items: 3,
+                        slideBy: 1,
+                        nav: true,
+                        dots: true
+                    },
+                    768: {
+                        items: 7,
+                        margin: 18,
+                        nav: false,
+                        dots: false,
+                        mouseDrag: false,
+                        touchDrag: false
+                    }
+                }
+            });
+        });
+    </script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>

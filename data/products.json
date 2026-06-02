@@ -1,0 +1,46 @@
+{
+  "sections": {
+    "grace": [
+      {
+        "name": "Anaya Grace Saree",
+        "price": "₹ 5,545.00",
+        "image_class": "traditions-kalamkari-3"
+      },
+      {
+        "name": "Ishika Silk Saree",
+        "price": "₹ 5,545.00",
+        "image_class": "admiral-blue-5"
+      },
+      {
+        "name": "Meera Classic Drape",
+        "price": "₹ 5,545.00",
+        "image": "https://c.animaapp.com/mnykxdpko0umwb/img/container.svg"
+      },
+      {
+        "name": "Kavya Elegance Saree",
+        "price": "₹ 5,545.00",
+        "image_class": "traditions-kalamkari-wrapper"
+      },
+      {
+        "name": "Aadhira Royal Saree",
+        "price": "₹ 5,545.00",
+        "image_class": "royal-beige-5"
+      },
+      {
+        "name": "Meera Classic Drape",
+        "price": "₹ 5,545.00",
+        "image": "https://c.animaapp.com/mnykxdpko0umwb/img/container.svg"
+      },
+      {
+        "name": "Kavya Elegance Saree",
+        "price": "₹ 5,545.00",
+        "image_class": "traditions-kalamkari-wrapper"
+      },
+      {
+        "name": "Aadhira Royal Saree",
+        "price": "₹ 5,545.00",
+        "image_class": "royal-beige-5"
+      }
+    ]
+  }
+}
